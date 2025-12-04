@@ -169,7 +169,7 @@ function App() {
     <>
       <DataContext.Provider value={dataMenu}>
         <Routes>
-          <Route path="/" element={<Brands />}  />
+          <Route path="/Dashboard-react" element={<Brands />}  />
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/signin" element={<SignIn />} />
           <Route path="/signup" element={<SignUp />} />
