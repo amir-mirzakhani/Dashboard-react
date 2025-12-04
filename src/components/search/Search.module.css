@@ -1,0 +1,26 @@
+.notification {
+  position: relative;
+  padding: 8px 16px;
+  border-radius: 20px;
+  display: inline-block;
+}
+
+.notificationNumber {
+  position: absolute;
+  top: -1px;
+  right: 1px;
+  color: white;
+  font-weight: bold;
+  background-color: red;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  font-size: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.notificationText {
+  margin-left: 8px;
+}

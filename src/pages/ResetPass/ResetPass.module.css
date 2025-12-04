@@ -1,0 +1,30 @@
+.Body {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: gray;
+  }
+  .container {
+    background-color: white;
+    border-radius: 10px;
+    width: 400px;
+    margin: 0 auto;
+    box-shadow: 0px 1px 2px 0px #151e2814;
+    box-shadow: 0px 2px 4px 0px #0d172114;
+    padding: 20px;
+  }
+  .from{
+    margin: 20px 0;
+  }
+  .form label {
+    display: block;
+  }
+  .input {
+    width: 100%;
+    border-radius: 5px;
+    border: 1px solid #cbd5e1;
+    padding: 15px;
+    margin: 10px 0;
+  }
+  

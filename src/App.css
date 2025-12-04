@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+a {
+  text-decoration: none !important;
+}
+.pointer {
+  cursor: pointer;
+}
+.boxShadow {
+  box-shadow: 0px 1px 2px 0px #151e2814;
+  box-shadow: 0px 2px 4px 0px #0d172114;
+  border-radius: 10px;
+}
+.trTabel th {
+  color: gray !important;
+  font-size: 15px;
+  background-color: #f9fafb !important;
+}
+.tBodyTabel tr td img {
+  margin-right: 10px;
+}
+.accordionBox {
+  padding: 15px;
+  background-color: #f4f6f8;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.listAccordian {
+  list-style-type: none;
+  padding: 0;
+  margin: 10px;
+}
+.listAccordian li {
+  color: gray;
+  margin: 15px 0;
+}
+.absolute{
+  position: absolute;
+  left: 180px;
+}

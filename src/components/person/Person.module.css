@@ -1,0 +1,31 @@
+.background {
+  background-image: url("../../assets/images/profile-cover.jpg");
+}
+.cover {
+  position: relative;
+  display: flex;
+  align-items: start;
+  justify-content: end;
+  height: 162px;
+}
+.cover img {
+  position: absolute;
+  left: 20px;
+  top: 111px;
+}
+.between {
+  position: relative;
+}
+.text {
+  position: absolute;
+  left: 180px;
+  padding: 15px 5px;
+  width: 75%;
+}
+.active {
+  border-top: 1px solid #624bff !important ;
+  color: #624bff !important;
+}
+.navLink {
+  color: #475569 !important;
+}

@@ -1,0 +1,13 @@
+.box {
+  height: 157px;
+  background-color: white;
+  border-radius: 8px;
+  padding: 20px;
+  box-shadow: 0px 1px 2px 0px #151e2814;
+  box-shadow: 0px 2px 4px 0px #0d172114;
+}
+.icon {
+  padding: 5px;
+  border-radius: 3px;
+  font-size: 17px;
+}

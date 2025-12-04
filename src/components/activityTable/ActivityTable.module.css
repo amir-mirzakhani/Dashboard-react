@@ -1,0 +1,11 @@
+.table {
+  box-shadow: 0px 1px 2px 0px #151e2814;
+  box-shadow: 0px 2px 4px 0px #0d172114;
+  border: 1px solid gray;
+  border-radius: 5px;
+}
+.tableHeader {
+  border-width: 1px 0px 1px 0px;
+  border-style: solid;
+  border-color: #e2e8f0;
+}

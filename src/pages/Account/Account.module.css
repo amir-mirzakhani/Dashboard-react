@@ -1,0 +1,27 @@
+.page {
+  background-color: #f4f6f8;
+}
+.sideNav {
+  height: 100%;
+  width: 20%;
+  position: fixed;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  background-color: #212b36 !important;
+  overflow-y: scroll;
+  overflow-x: hidden;
+  padding: 10px;
+  box-shadow: 0px 1px 2px 0px #151e2814;
+  box-shadow: 0px 2px 4px 0px #0d172114;
+}
+.sideNav::-webkit-scrollbar {
+  display: none;
+}
+.holeDash {
+  position: relative;
+  left: 20%;
+  top: 0;
+  width: 80%;
+  padding: 20px;
+}
